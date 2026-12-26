@@ -1,0 +1,12 @@
+# your own copy of the song and its lyrics: never commit these
+assets/*
+!assets/README.md
+
+# caches and results
+work/
+out/
+*.mp4
+
+__pycache__/
+.venv/
+.DS_Store

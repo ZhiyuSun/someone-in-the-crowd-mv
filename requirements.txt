@@ -1,0 +1,7 @@
+# the versions the film was drawn with; ffmpeg and the cairo library must be installed separately
+numpy~=2.5
+scipy~=1.18
+opencv-python-headless~=5.0
+cairocffi~=1.7
+pillow~=13.0
+librosa~=1.1
